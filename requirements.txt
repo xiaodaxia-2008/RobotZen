@@ -1,0 +1,10 @@
+ipython
+matplotlib
+numpy
+scipy
+pyglet==1.5.7
+PyQt5
+vtk>=9.0.1
+path
+kiwizen>=0.0.6
+toppra

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=RobotZen
+Comment=Robot Simulatior
+Exec=/home/zen/Rvbust/Sources/RobotZen/StartRobotZen.sh
+Icon=/home/zen/Rvbust/Sources/RobotZen/Resources/Robot.png
+Terminal=true
+StartupNotify=true
+Type=Application
+X-Desktop-File-Install-Version=0.24
