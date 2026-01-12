@@ -173,11 +173,11 @@ class MainWindow(QMainWindow):
         fpath = Path(fpath)
         if not fpath:
             return
-        if Path(fpath).ext in mesh_ext:
+        if Path(fpath).suffix in mesh_ext:
             _ = BaseNode(fpath.stem, LoadMesh(fpath), self.render_node)
             self.status_signal.emit(
                 f"{fpath} has been loaded", logging.INFO)
-        elif Path(fpath).ext in robot_ext:
+        elif Path(fpath).suffix in robot_ext:
             self.robot = RobotModel(fpath)
             self.robot.root_node.AttachTo(self.render_node)
             self.status_signal.emit(
@@ -185,7 +185,7 @@ class MainWindow(QMainWindow):
             self.controller = Controller(self.robot)
             self.controller.singal_robot_state_change.connect(self.iren.Render)
 
-        elif Path(fpath).ext in points_ext:
+        elif Path(fpath).suffix in points_ext:
             try:
                 pos = np.loadtxt(fpath)
                 if pos.shape[1] == 3:

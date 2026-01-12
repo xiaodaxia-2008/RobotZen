@@ -79,13 +79,13 @@ def LoadDaeMesh(mesh_file: str, renderer=None):
 
 def LoadMesh(mesh_file: str, parent=None):
     actor = None
-    if Path(mesh_file).ext.lower().endswith(".stl"):
+    if Path(mesh_file).suffix.lower().endswith(".stl"):
         actor = LoadStlMesh(mesh_file)
-    elif Path(mesh_file).ext.lower().endswith(".obj"):
+    elif Path(mesh_file).suffix.lower().endswith(".obj"):
         actor = LoadObjMesh(mesh_file)
-    elif Path(mesh_file).ext.lower().endswith(".dae"):
+    elif Path(mesh_file).suffix.lower().endswith(".dae"):
         actor = LoadDaeMesh(mesh_file)
-    elif Path(mesh_file).ext.lower().endswith(".ply"):
+    elif Path(mesh_file).suffix.lower().endswith(".ply"):
         actor = LoadPlyMesh(mesh_file)
     return actor
 
